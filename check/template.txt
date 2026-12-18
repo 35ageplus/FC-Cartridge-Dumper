@@ -1,0 +1,3 @@
+PASS A4 3 pages, 50 mm rulers on both axes, 96.52 x 86.36 mm outline
+PASS all 226 component drill centres and diameters plus 4 mounting holes
+Maximum combined vector deviation 0.0000397 mm before printing

@@ -1,0 +1,9 @@
+Simulating checked firmware/fc60.hex, bytes 1438
+PASS lock, invalid ranges, bad opcode, conflict, CRC, raw PRG/CHR/RAM, 0 writes
+PASS M0 16+8 KiB / two full reads + iNES + expected payload / {'prg': 131073, 'chr': 32768, 'ram': 16384, 'writes': 0}
+PASS M0 32+0 KiB / two full reads + iNES + expected payload / {'prg': 65536, 'chr': 0, 'ram': 0, 'writes': 0}
+PASS M1 64+16 KiB / two full reads + iNES + expected payload / {'prg': 163952, 'chr': 32768, 'ram': 0, 'writes': 112}
+PASS M2 64+0 KiB / two full reads + iNES + expected payload / {'prg': 163848, 'chr': 0, 'ram': 0, 'writes': 8}
+PASS M3 32+32 KiB / two full reads + iNES + expected payload / {'prg': 65544, 'chr': 65536, 'ram': 0, 'writes': 8}
+PASS M4 64+16 KiB / two full reads + iNES + expected payload / {'prg': 147456, 'chr': 32768, 'ram': 0, 'writes': 96}
+PASS host safeguards: explicit bank consent, stuck data, duplicates, conflict refusal, mismatch, no overwrite

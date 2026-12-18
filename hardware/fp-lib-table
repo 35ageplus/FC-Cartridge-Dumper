@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "FC")(type "KiCad")(uri "${KIPRJMOD}/FC.pretty")(options "")(descr "FC60 local")))

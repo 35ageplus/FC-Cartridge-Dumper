@@ -1,0 +1,15 @@
+* text=auto
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.cjs text eol=lf
+*.c text eol=lf
+*.md text eol=lf
+*.kicad_* -text whitespace=cr-at-eol
+*-lib-table -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol
+*.hex -text whitespace=cr-at-eol
+*.epro2 binary
+*.zip binary
+*.pdf binary
+*.png binary

@@ -1,0 +1,7 @@
+{
+  "name": "fc60-simulation",
+  "private": true,
+  "dependencies": {
+    "avr8js": "0.21.0"
+  }
+}

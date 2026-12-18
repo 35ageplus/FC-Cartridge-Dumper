@@ -1,0 +1,11 @@
+FC60_RevB.kicad_pcb SHA256 258815a3e27ec24c0fcb16f4cd4a9c1993ffd6ab1a342325c5941b8f45defaf8
+FC60_RevB.epro2 SHA256 4d1080de76344601db25a151da9df76ea85ab30ed58b4e739d35894c520d2b5e
+PASS 42 matched PCB/schematic objects and values, including R14-R16 1k and R20-R22 68R
+PASS 226 plated pads: locations, diameters, drills and nets including 15 isolated NC pads
+PASS H1-H4: four 3.20 mm non-plated holes at the original locations
+PASS closed board outline 96.52 x 86.36 mm
+PASS 642 tracks: copper layer, width, both endpoints and net
+PASS 109 through vias: positions, nets, 0.70 mm outside diameter and 0.30 mm drill
+PASS saved via rule and 10 mil (0.254 mm) copper clearance rule
+PASS layer 1: 5 GND fills, 9347 vertices, maximum change 0.00000178 mm
+PASS layer 2: 8 GND fills, 6986 vertices, maximum change 0.00000177 mm

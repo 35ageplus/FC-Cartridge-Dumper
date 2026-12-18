@@ -1,0 +1,7 @@
+PASS independent FC reference (60 pins), Nano, bus buffer and shift register checks
+PASS closed outline 96.52 x 86.36 mm
+PASS matching outer pads and masks, tented vias
+PASS drill registration: 335 plated = 226 component + 109 via, 4 NPTH
+PASS physical Gerber connectivity: 82 terminal groups (including NC pads), no opens/shorts
+PASS ZIP integrity and content: FC60-RevB-JLCPCB.zip
+SHA256 1dc96125e186656dfc7a880f8355d47ad74bae1a1627db0a36cf421cdf82e175

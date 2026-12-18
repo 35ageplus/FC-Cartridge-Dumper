@@ -1,0 +1,9 @@
+AVR Memory Usage
+----------------
+Device: atmega328p
+
+Program:    1438 bytes (4.4% Full)
+(.text + .data + .bootloader)
+
+Data:        512 bytes (25.0% Full)
+(.data + .bss + .noinit)
